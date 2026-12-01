@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Wizard step 3: the user. Typed straight in, or picked from the saved users with the button next
+  to it. A picked user is linked: no password here, it comes from Users. Typing over the name
+  breaks the link and the fields come back.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Label" android:layout_marginTop="0dp" android:text="@string/user" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <tr.inversa.boxtordp.TextField
+            android:id="@+id/user"
+            style="@style/Field"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:hint="@string/user_hint"
+            android:inputType="text|textNoSuggestions" />
+
+        <Button
+            android:id="@+id/pickUser"
+            style="@style/Action"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="4dp"
+            android:text="@string/user_pick" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/linkedNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/user_linked"
+        android:textColor="@color/accent_green"
+        android:textSize="14sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/ownFields"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView style="@style/Label" android:text="@string/password" />
+        <!-- the password with an eye next to it, to check what was typed (PasswordToggle) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <tr.inversa.boxtordp.TextField
+                android:id="@+id/password"
+                style="@style/Field"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:inputType="textPassword" />
+
+            <ImageButton
+                android:id="@+id/showPassword"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="4dp"
+                android:background="@drawable/menu_item"
+                android:contentDescription="@string/show_password"
+                android:src="@drawable/ic_eye" />
+        </LinearLayout>
+
+        <TextView style="@style/Label" android:text="@string/domain" />
+        <tr.inversa.boxtordp.TextField android:id="@+id/domain" style="@style/Field" android:hint="@string/optional" android:inputType="text|textNoSuggestions" />
+
+        <CheckBox android:id="@+id/saveUser" style="@style/Check" android:text="@string/user_save_to_list" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/user_empty_explain"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+</LinearLayout>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The hidden session bar (TASARIM.md 7, Aşama 1). Opened with right Ctrl + right Shift, or with the
+  remote's MENU key when there is no keyboard. It sits over the session rather than replacing it:
+  the RDP surface keeps drawing behind it, so opening the bar costs nothing on the server side.
+
+  A plain row of focusable buttons, walked with the D-pad. Sized for a TV seen from the sofa.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:background="@color/bar"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="32dp"
+    android:paddingEnd="32dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp"
+    android:visibility="gone">
+
+    <TextView
+        android:id="@+id/barTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/barCad"
+        style="@style/BarAction"
+        android:text="@string/bar_cad" />
+
+    <Button
+        android:id="@+id/barKeyboard"
+        style="@style/BarAction"
+        android:text="@string/keyboard" />
+
+    <Button
+        android:id="@+id/barSettings"
+        style="@style/BarAction"
+        android:text="@string/settings" />
+
+    <Button
+        android:id="@+id/barDisconnect"
+        style="@style/BarAction"
+        android:text="@string/bar_disconnect" />
+
+    <Button
+        android:id="@+id/barClose"
+        style="@style/BarAction"
+        android:text="@string/bar_close" />
+</LinearLayout>

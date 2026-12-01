@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Connection templates: a name and the options. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Label" android:layout_marginTop="0dp" android:text="@string/template_name" />
+    <tr.inversa.boxtordp.TextField android:id="@+id/name" style="@style/Field" android:inputType="textCapSentences" />
+
+    <include layout="@layout/view_options_form" />
+</LinearLayout>

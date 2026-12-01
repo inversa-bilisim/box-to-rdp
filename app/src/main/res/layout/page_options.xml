@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wizard step 2: fill the options from a template, or set them one by one. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Label" android:layout_marginTop="0dp" android:text="@string/template" />
+    <Button android:id="@+id/template" style="@style/ChoiceRow" android:text="@string/template_pick" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/template_explain"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <include layout="@layout/view_options_form" />
+
+    <CheckBox android:id="@+id/onStart" style="@style/Check" android:text="@string/connect_on_start" />
+
+    <Button
+        android:id="@+id/saveAsTemplate"
+        style="@style/Action"
+        android:layout_marginTop="16dp"
+        android:text="@string/save_as_template" />
+</LinearLayout>

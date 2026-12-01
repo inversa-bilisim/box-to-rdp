@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Not grantable to normal apps; given once per device with
+         "adb shell pm grant tr.inversa.boxtordp android.permission.WRITE_SECURE_SETTINGS"
+         so the app can switch its own key capture service back on (Android turns accessibility
+         services off when their app is force-stopped). Without it the app still works, only the
+         Win key, Alt+Tab and the F keys stay with Android on Google TV. -->
+    <uses-permission
+        android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- Reading a USB stick needs nothing, writing to it needs this. Not grantable from the UI on
+         a TV box, so it is given once per device next to WRITE_SECURE_SETTINGS with
+         "adb shell appops set tr.inversa.boxtordp MANAGE_EXTERNAL_STORAGE allow". -->
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <!-- Starting with the box. Only acts when a connection is marked "connect on startup". -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Not for drawing anything. Android blocks apps in the background from putting an activity
+         on screen; holding this permission lifts that, which is the reliable way to come up with
+         the box when the boot exemption is not enough. Given over adb like the grants above:
+         "adb shell appops set tr.inversa.boxtordp SYSTEM_ALERT_WINDOW allow". -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.software.leanback" android:required="false" />
+
+    <!-- Predictive back (the default from targetSdk 36) stops KEYCODE_BACK from ever reaching the
+         app, and an OnBackInvokedCallback carries no KeyEvent. We need the raw event: the remote's
+         BACK and a USB keyboard's Esc both arrive as KEYCODE_BACK on this box and are told apart by
+         scan code, so that Esc can go to Windows instead of closing the session. -->
+    <application
+        android:enableOnBackInvokedCallback="false"
+        android:allowBackup="false"
+        android:banner="@drawable/banner"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+
+        <!-- The connection screen is what the launcher opens. It is also the target of the adb
+             test loop in DENEME.md: given a "host" extra it forwards straight to the session. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:screenOrientation="landscape"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- First-run question: at a desk or on a TV (UiScale). -->
+        <activity
+            android:name=".UiModeActivity"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:screenOrientation="landscape"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
+        <!-- configChanges keeps the surface alive: a rotation or a keyboard being plugged in must
+             not tear down a live RDP session. -->
+        <activity
+            android:name=".SessionActivity"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|screenLayout|smallestScreenSize|uiMode|density"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="landscape"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+
+        <receiver
+            android:name=".BootReceiver"
+            android:directBootAware="false"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".KeyCaptureService"
+            android:exported="true"
+            android:label="@string/key_capture_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/key_capture_service" />
+        </service>
+
+    </application>
+</manifest>

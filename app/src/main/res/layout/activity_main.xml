@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Connection screen, monitor first (0.35): a menu bar along the top (New connection, Connection
+  templates, Users and Settings side by side, the logo at the right end), a quick connection row,
+  saved connections as tiles,
+  and a panel that slides in from the right for anything that is filled in (view_flyout.xml).
+  Every control is an ordinary focusable view, so a keyboard works throughout and the remote can
+  be added later without rebuilding the screen.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/menuNew"
+                style="@style/MenuItem"
+                android:text="@string/menu_new" />
+
+            <Button
+                android:id="@+id/menuTemplates"
+                style="@style/MenuItem"
+                android:text="@string/menu_templates" />
+
+            <Button
+                android:id="@+id/menuUsers"
+                style="@style/MenuItem"
+                android:text="@string/menu_users" />
+
+            <Button
+                android:id="@+id/menuSettings"
+                style="@style/MenuItem"
+                android:text="@string/settings" />
+
+            <!-- desk / TV in one press (MainActivity.toggleUiMode); shows the mode in use -->
+            <ImageButton
+                android:id="@+id/menuMode"
+                android:layout_width="48dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/menu_item"
+                android:contentDescription="@string/mode_to_tv"
+                android:src="@drawable/ic_mode_desk" />
+
+            <!-- on-screen keyboard on / off for these screens (MainActivity.toggleKeyboard) -->
+            <ImageButton
+                android:id="@+id/menuKeyboard"
+                android:layout_width="48dp"
+                android:layout_height="40dp"
+                android:background="@drawable/menu_item"
+                android:contentDescription="@string/keyboard_hide"
+                android:src="@drawable/ic_keyboard" />
+
+            <!-- pushes the logo to the right end, where Settings used to be -->
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <!-- the whole logo: the mark (cropped from brand/mark-1024.png; ic_mark is the
+                 launcher foreground with its safe-zone margins and looked cut off here) and the
+                 name in the brand colours, set in MainActivity -->
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/logo_mark" />
+
+            <TextView
+                android:id="@+id/wordmark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:importantForAccessibility="no"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/divider" />
+
+        <!-- Quick connection: address, port, user, connect - with the default options, saved
+             nowhere (MainActivity.quickConnect). The password is asked by CredentialPrompt. -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:baselineAligned="false"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:text="@string/quick_title"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp" />
+
+            <tr.inversa.boxtordp.TextField
+                android:id="@+id/quickHost"
+                style="@style/Field"
+                android:layout_width="240dp"
+                android:layout_marginTop="0dp"
+                android:hint="@string/address_hint"
+                android:inputType="textUri" />
+
+            <tr.inversa.boxtordp.TextField
+                android:id="@+id/quickPort"
+                style="@style/Field"
+                android:layout_width="84dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="0dp"
+                android:hint="3389"
+                android:inputType="number"
+                android:maxLength="5" />
+
+            <tr.inversa.boxtordp.TextField
+                android:id="@+id/quickUser"
+                style="@style/Field"
+                android:layout_width="200dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="0dp"
+                android:hint="@string/user_hint"
+                android:inputType="text|textNoSuggestions" />
+
+            <Button
+                android:id="@+id/quickConnect"
+                style="@style/Action"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/primary_button"
+                android:text="@string/connect" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/no_profiles"
+            android:textColor="@color/text_secondary"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <ScrollView
+            android:id="@+id/scroll"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="20dp"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp">
+
+            <!-- filled with rows of tiles by MainActivity; the column count follows the width -->
+            <LinearLayout
+                android:id="@+id/grid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </ScrollView>
+    </LinearLayout>
+
+    <include layout="@layout/view_flyout" />
+</FrameLayout>

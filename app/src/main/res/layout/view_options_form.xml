@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The connection options, shared by wizard step 2 and the template editor (OptionsForm.kt). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView style="@style/Label" android:text="@string/keyboard" />
+    <Button android:id="@+id/keyboard" style="@style/ChoiceRow" />
+
+    <TextView style="@style/Label" android:text="@string/display" />
+    <Button android:id="@+id/display" style="@style/ChoiceRow" />
+
+    <TextView style="@style/Label" android:text="@string/graphics" />
+    <Button android:id="@+id/graphics" style="@style/ChoiceRow" />
+
+    <TextView style="@style/Label" android:text="@string/dpi_scale" />
+    <Button android:id="@+id/scale" style="@style/ChoiceRow" />
+
+    <CheckBox android:id="@+id/sound" style="@style/Check" android:text="@string/sound" />
+
+    <!-- USB sticks plugged into the box go to Windows as \\tsclient\USB (on by default) -->
+    <CheckBox android:id="@+id/drives" style="@style/Check" android:text="@string/drives" />
+</LinearLayout>

@@ -1,0 +1,43 @@
+Box to RDP
+Copyright (C) 2026 Inversa
+
+Bu program özgür yazılımdır: Özgür Yazılım Vakfı'nın yayımladığı GNU Genel Kamu
+Lisansı'nın 3. sürümü ya da (tercihinize göre) daha sonraki bir sürümü altında
+dağıtabilir ve/veya değiştirebilirsiniz. Lisans metni LICENSE dosyasındadır.
+
+Bu program faydalı olacağı umuduyla dağıtılmaktadır, ancak HİÇBİR GARANTİSİ
+YOKTUR; TİCARİ ELVERİŞLİLİK veya BELİRLİ BİR AMACA UYGUNLUK garantisi dahi
+verilmez. Ayrıntılar için GNU Genel Kamu Lisansı'na bakın.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See the LICENSE file.
+
+"Box to RDP" / "BoxToRDP" adı ve logosu lisansın kapsamında değildir; kodu
+çatallayanlar kendi ürünlerini başka bir adla ve başka bir simgeyle yayımlamalıdır.
+The "Box to RDP" / "BoxToRDP" name and logo are not covered by this license.
+
+--------------------------------------------------------------------------------
+Üçüncü taraf bileşenler / Third-party components
+
+Aşağıdaki bileşenler Apache License 2.0 altındadır. Apache 2.0, GPLv3 ile
+uyumludur; bu bileşenler APK içinde kendi lisanslarıyla birlikte dağıtılır.
+
+FreeRDP / WinPR
+https://www.freerdp.com — Apache License, Version 2.0
+
+APK, FreeRDP ve WinPR paylaşımlı kitaplıklarını içerir.
+
+native/patches/h264_mediacodec.c, FreeRDP kaynağındaki
+libfreerdp/codec/h264_mediacodec.c dosyasının değiştirilmiş bir kopyasıdır,
+Copyright 2022 Ely Ronnen <elyronnen@gmail.com>; değişiklikler dosya başlığında
+listelenmiştir. Bu dosya Apache License 2.0 altında kalır.
+
+OpenSSL
+https://www.openssl.org — Apache License, Version 2.0
+
+APK, OpenSSL paylaşımlı kitaplıklarını içerir.
+
+Apache License, Version 2.0 metni:
+http://www.apache.org/licenses/LICENSE-2.0

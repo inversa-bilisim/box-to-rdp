@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  First-run question: how is this box used? Shown at the box's own size (UiScale is not applied
+  here), which is readable from the sofa and from the desk alike. Two big focusable tiles, so the
+  remote and the mouse both get there in one step.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingStart="48dp"
+    android:paddingEnd="48dp"
+    android:paddingTop="27dp"
+    android:paddingBottom="27dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ui_mode_question"
+        android:textColor="@color/text_primary"
+        android:textSize="24sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/desk"
+            style="@style/ModeTile"
+            android:layout_marginEnd="12dp">
+
+            <TextView
+                style="@style/ModeTitle"
+                android:text="@string/ui_mode_desk" />
+
+            <TextView
+                style="@style/ModeBody"
+                android:text="@string/ui_mode_desk_body" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tv"
+            style="@style/ModeTile"
+            android:layout_marginStart="12dp">
+
+            <TextView
+                style="@style/ModeTitle"
+                android:text="@string/ui_mode_tv" />
+
+            <TextView
+                style="@style/ModeBody"
+                android:text="@string/ui_mode_tv_body" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/ui_mode_later"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+</LinearLayout>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Box to RDP</string>
+    <string name="key_capture_label">RDP key capture</string>
+    <string name="key_capture_description">While a remote desktop session is on screen, forwards keys Android keeps for itself — the Windows key, Alt+Tab and the function keys — to Windows. Does nothing while no session is open, and never reads screen content.</string>
+
+    <string name="no_profiles">No connections yet. Click “New connection” at the top to add one.</string>
+    <string name="edit">Edit</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="duplicate_name">%1$s (copy)</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="name">Name</string>
+    <string name="host">Server</string>
+    <string name="port">Port</string>
+    <string name="user">User</string>
+    <string name="domain">Domain</string>
+    <string name="password">Password</string>
+    <string name="keyboard">Keyboard layout</string>
+    <string name="display">Resolution</string>
+    <string name="graphics">Picture</string>
+    <string name="sound">Sound</string>
+    <string name="drives">Share USB drives plugged into the box with Windows</string>
+    <string name="connect_on_start">Connect on startup</string>
+    <string name="host_required">A server address is required.</string>
+
+    <string name="display_screen">Same as screen</string>
+    <string name="display_screen_size">Same as screen (%1$dx%2$d)</string>
+    <string name="display_add">Add a resolution…</string>
+    <string name="display_add_button">Add</string>
+    <string name="display_width">Width</string>
+    <string name="display_height">Height</string>
+    <string name="display_add_message">Width and height in pixels. This screen is %1$dx%2$d. A size of a different shape than the screen is stretched to fill it.</string>
+    <string name="display_add_invalid">Between %1$d and %2$d, width an even number</string>
+
+
+    <!-- session bar -->
+    <string name="bar_cad">Ctrl+Alt+Del</string>
+    <string name="bar_disconnect">Disconnect</string>
+    <string name="bar_close">Close</string>
+    <string name="bar_hint">Right Ctrl + right Shift opens this bar</string>
+    <string name="settings">Settings</string>
+
+    <!-- reconnecting -->
+    <string name="reconnecting">Reconnecting\u2026</string>
+    <string name="reconnecting_detail">%1$s \u2014 attempt %2$d</string>
+    <string name="reconnect_failed">Could not connect</string>
+    <string name="retry">Try again</string>
+    <string name="back_to_list">Back to connections</string>
+
+    <!-- certificate -->
+    <string name="cert_title">Is this the right server?</string>
+    <string name="cert_changed_title">This server\'s certificate has changed</string>
+    <string name="cert_body">%1$s offers a certificate that nobody vouches for. That is normal for a remote desktop server on your own network: check the fingerprint once and it will not be asked again.</string>
+    <string name="cert_changed_body">%1$s answered with a different certificate than the one trusted before. If the server was rebuilt or reinstalled, this is expected. If it was not, somebody may be sitting between this box and the server.</string>
+    <string name="cert_fingerprint">Fingerprint\n%1$s</string>
+    <string name="cert_old_fingerprint">Previously trusted\n%1$s</string>
+    <string name="cert_issuer">Issued for %1$s by %2$s</string>
+    <string name="cert_trust">Trust</string>
+    <string name="cert_once">Only this time</string>
+    <string name="cert_refuse">Do not connect</string>
+    <string name="cert_refused">Connection refused: the certificate was not accepted.</string>
+
+    <!-- settings screen -->
+    <string name="background_minutes">Session in the background</string>
+    <string name="background_forever">Keep it open</string>
+    <string name="background_minutes_value">Close after %1$s</string>
+    <string name="background_explain">When you leave the app, the session stays open on the server and you come back to exactly where you were. This decides how long the server keeps it waiting.</string>
+    <string name="forget_certificates">Forget trusted servers</string>
+    <string name="forget_certificates_done">Trusted certificates forgotten. The next connection will ask again.</string>
+    <string name="forget_certificates_none">There was nothing to forget.</string>
+    <string name="minutes_15">15 minutes</string>
+    <string name="minutes_30">30 minutes</string>
+    <string name="hours_1">1 hour</string>
+    <string name="hours_2">2 hours</string>
+    <string name="hours_4">4 hours</string>
+
+    <!-- start with the box -->
+    <string name="autostart_heading">Starting with the box</string>
+    <string name="autostart_started">It started by itself the last time the box was switched on (%1$s).</string>
+    <string name="autostart_attempted">The last time the box was switched on (%1$s) Android did not let the app open. The session is one button away, but the box will not go straight to Windows.</string>
+    <string name="autostart_refused">The last time the box was switched on (%1$s) Android refused to open the app (%2$s).</string>
+    <string name="autostart_no_profile">No connection is set to start with the box. Open a connection and tick \"Connect on startup\".</string>
+    <string name="autostart_untested">The box has not been switched off and on since this version was installed, so there is nothing to report yet.</string>
+    <string name="autostart_permission_hint">Allowing \"display over other apps\" lifts the restriction. Over adb: appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
+    <string name="open_android_settings">Open Android settings</string>
+    <string name="settings_not_available">This box does not offer that settings screen. Use the adb command above.</string>
+
+    <!-- DPI -->
+    <string name="dpi_scale">Text and icon size</string>
+    <string name="dpi_100">Normal (100%)</string>
+    <string name="dpi_140">Large (140%)</string>
+    <string name="dpi_180">Very large (180%)</string>
+
+    <!-- first-run question and Settings: how the box is used (UiScale) -->
+    <string name="ui_mode_question">How will you use this box?</string>
+    <string name="ui_mode_desk">At a desk</string>
+    <string name="ui_mode_desk_body">Monitor, keyboard and mouse. Menus at normal size.</string>
+    <string name="ui_mode_tv">On a TV</string>
+    <string name="ui_mode_tv_body">With the remote, from a distance. Large menus.</string>
+    <string name="ui_mode_later">You can change this later in Settings. The Windows desktop is not affected.</string>
+    <string name="ui_mode">Used</string>
+    <string name="ui_size">Menu size</string>
+    <string name="ui_size_value">%1$d%%</string>
+    <string name="ui_size_recommended">%1$s (recommended)</string>
+    <string name="ui_explain">Changes only the size of this app\'s menus. The size of the Windows desktop is set per connection, under “Text and icon size”.</string>
+
+    <!-- connection screen, monitor first (0.35) -->
+    <string name="menu_new">New connection</string>
+    <string name="menu_templates">Connection templates</string>
+    <string name="menu_users">Users</string>
+    <string name="more">More</string>
+    <string name="connect">Connect</string>
+    <string name="tile_startup">Connects on startup</string>
+    <string name="tile_no_user">No user, Windows will ask</string>
+    <string name="startup_on">Connect on startup</string>
+    <string name="startup_off">Stop connecting on startup</string>
+    <string name="connection_delete_confirm">Delete this connection?</string>
+    <string name="edit_connection">Edit connection</string>
+    <string name="step_of">%1$s · step %2$d of %3$d</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="optional">optional</string>
+    <string name="name_required">A name is required.</string>
+
+    <!-- wizard -->
+    <string name="wiz_connection">Connection</string>
+    <string name="wiz_options">Connection options</string>
+    <string name="wiz_user">User</string>
+    <string name="connection_name">Name</string>
+    <string name="connection_name_hint">A name for this connection, e.g. Office</string>
+    <string name="address">Address</string>
+    <string name="address_hint">Server name or IP address</string>
+    <string name="template">Template</string>
+    <string name="template_pick">Fill from a template…</string>
+    <string name="template_filled">Filled from: %1$s</string>
+    <string name="template_none">From scratch (defaults)</string>
+    <string name="template_explain">A template fills in the options below; change any of them afterwards. Changing the template later does not change this connection.</string>
+    <string name="save_as_template">Save these options as a template</string>
+    <string name="template_saved">Template saved: %1$s</string>
+    <string name="user_hint">User name</string>
+    <string name="user_pick">Choose</string>
+    <string name="user_pick_title">Saved users</string>
+    <string name="user_none_saved">No saved users yet. Add them under Users at the top.</string>
+    <string name="user_linked">Saved user. The password comes from Users: change it there and every connection using this user gets it.</string>
+    <string name="user_save_to_list">Also save to Users</string>
+    <string name="user_empty_explain">Leave the password empty and it is asked for every time you connect.</string>
+
+    <!-- users -->
+    <string name="users_empty">No saved users. A saved user can be picked for any number of connections; when the Windows password changes, it is changed once, here.</string>
+    <string name="user_new">New user</string>
+    <string name="user_edit">Edit user</string>
+    <string name="user_explain">Connections pick this user under step 3, User.</string>
+    <string name="user_used_by">Used by %1$d connection(s)</string>
+    <string name="user_unused">Not used by any connection</string>
+    <string name="user_required">A user name is required.</string>
+    <string name="user_delete_confirm">Delete this user?</string>
+    <string name="user_delete_used">%1$d connection(s) use this user. After deleting it, Windows will ask for the user and password on those connections.</string>
+
+    <!-- templates -->
+    <string name="templates_empty">No templates yet. A template keeps a set of connection options under a name, so new connections can be filled from it.</string>
+    <string name="template_new">New template</string>
+    <string name="template_edit">Edit template</string>
+    <string name="template_name">Template name</string>
+    <string name="template_delete_confirm">Delete this template? Connections filled from it keep their options.</string>
+
+    <!-- keyboard layout for this app's own text fields (0.38) -->
+    <string name="local_keyboard">Keyboard layout in this app</string>
+    <string name="local_keyboard_explain">For typing names, addresses and passwords here. The layout inside Windows is chosen per connection.</string>
+    <string name="mode_to_tv">Switch to TV use</string>
+    <string name="mode_to_desk">Switch to desk use</string>
+    <string name="mode_now_tv">TV use</string>
+    <string name="mode_now_desk">Desk use</string>
+    <string name="keyboard_on">On-screen keyboard on</string>
+    <string name="keyboard_off">On-screen keyboard off</string>
+    <string name="keyboard_show">Show the on-screen keyboard</string>
+    <string name="keyboard_hide">Hide the on-screen keyboard</string>
+    <string name="soft_keyboard">On-screen keyboard</string>
+    <string name="soft_keyboard_auto">By use (now: %1$s)</string>
+    <string name="soft_keyboard_on">shown</string>
+    <string name="soft_keyboard_off">hidden</string>
+    <string name="soft_keyboard_show">Always show</string>
+    <string name="soft_keyboard_hide">Never show</string>
+    <string name="soft_keyboard_explain">Only for typing on these screens; Windows is typed into with your keyboard. The keyboard button in the menu bar changes this too.</string>
+    <string name="kbd_auto">Automatic: %1$s</string>
+    <string name="kbd_trq">Turkish Q</string>
+    <string name="kbd_us">English (US)</string>
+    <string name="kbd_system">Android\'s setting</string>
+
+    <!-- asked before connecting when no password is saved (CredentialPrompt) -->
+    <string name="cred_missing">No password is saved for this connection. Windows wants it before it shows anything.</string>
+    <string name="cred_rejected">Windows did not accept the user name or password. Enter them again.</string>
+    <string name="cred_save">Save the password</string>
+    <string name="cred_save_linked">Save the password for %1$s (every connection using this user)</string>
+
+    <!-- picture modes with their explanation (ChoiceRow with descriptions) -->
+    <string name="apply">Apply</string>
+    <string name="gfx_progressive">GFX (progressive)</string>
+    <string name="gfx_avc420">GFX + H.264 (AVC420)</string>
+    <string name="gfx_plain">GFX (server chooses)</string>
+    <string name="gfx_rfx">GFX + RemoteFX</string>
+    <string name="gfx_off">Classic bitmap</string>
+    <string name="gfx_progressive_desc">Recommended, the default. Nothing to set on the server.\n\nThe picture is decoded by this device, without H.264. Best for office work and the browser: text stays sharp and the screen responds quickly.\n\nMoving content such as video or dragging windows is less smooth than with H.264.</string>
+    <string name="gfx_avc420_desc">H.264, meant for video. Needs a group policy on the server:\nComputer Configuration → Administrative Templates → Windows Components → Remote Desktop Services → Remote Desktop Session Host → Remote Session Environment\n• Prioritize H.264/AVC 444 graphics mode for Remote Desktop connections\n• Configure H.264/AVC hardware encoding for Remote Desktop connections\n\nNote: some Windows versions, Windows 11 among them, do not send H.264 to a client that offers only this mode. The picture then looks the same as with progressive.</string>
+    <string name="gfx_plain_desc">GFX on, the server picks the compression; H.264 off. Nothing to set on the server.\n\nTry it if the picture shows faults with progressive.</string>
+    <string name="gfx_rfx_desc">GFX with the older RemoteFX compression, from the Windows 7 / Server 2008 R2 days. Nothing to set on the server.\n\nMostly useful with older servers. On current Windows, progressive usually works better.</string>
+    <string name="gfx_off_desc">GFX off: the oldest way of sending the screen, which every RDP server understands, old Windows versions included.\n\nUsually the heaviest on the network. Use it only when the other modes do not connect or show no picture.</string>
+
+    <string name="recent_hosts">Earlier addresses</string>
+    <string name="forget">Forget</string>
+
+    <string name="quick_title">Quick connection</string>
+    <string name="cred_quick">A quick connection uses the default options and is not saved. The password is used for this connection only.</string>
+
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="move_left">Move left</string>
+    <string name="move_right">Move right</string>
+    <string name="about">Box to RDP %1$s · Free software under the GNU GPL, version 3 or later, with no warranty.\nSource code: github.com/inversa-bilisim/box-to-rdp</string>
+</resources>

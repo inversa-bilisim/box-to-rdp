@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Settings that belong to the app rather than to one connection. Deliberately short: everything
+  that varies per server lives on the connection screen, and a box that is set up once should not
+  present its owner with a wall of switches.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:clipToPadding="false"
+    android:paddingStart="48dp"
+    android:paddingEnd="48dp"
+    android:paddingTop="27dp"
+    android:paddingBottom="27dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/settings"
+            android:textColor="@color/text_primary"
+            android:textSize="24sp" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_marginTop="24dp"
+            android:text="@string/ui_mode" />
+
+        <Button
+            android:id="@+id/uiMode"
+            style="@style/ChoiceRow" />
+
+        <TextView
+            style="@style/Label"
+            android:text="@string/ui_size" />
+
+        <Button
+            android:id="@+id/uiSize"
+            style="@style/ChoiceRow" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/ui_explain"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_marginTop="28dp"
+            android:text="@string/local_keyboard" />
+
+        <Button
+            android:id="@+id/localKeyboard"
+            style="@style/ChoiceRow" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/local_keyboard_explain"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_marginTop="28dp"
+            android:text="@string/soft_keyboard" />
+
+        <Button
+            android:id="@+id/softKeyboard"
+            style="@style/ChoiceRow" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/soft_keyboard_explain"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            style="@style/Label"
+            android:layout_marginTop="28dp"
+            android:text="@string/background_minutes" />
+
+        <Button
+            android:id="@+id/background"
+            style="@style/ChoiceRow" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/background_explain"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/forgetCertificates"
+            style="@style/Action"
+            android:layout_marginTop="28dp"
+            android:text="@string/forget_certificates" />
+
+        <!-- What actually happened the last time the box was switched on, and a way to
+             act on it. Nobody can diagnose this from the box's own settings. -->
+        <TextView
+            android:id="@+id/autostartTitle"
+            style="@style/Label"
+            android:layout_marginTop="28dp"
+            android:text="@string/autostart_heading"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/autostartNote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/autostartSettings"
+            style="@style/Action"
+            android:layout_marginTop="12dp"
+            android:text="@string/open_android_settings"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/close"
+            style="@style/Action"
+            android:layout_marginTop="28dp"
+            android:text="@string/bar_close" />
+
+        <!-- GPL: say where the source is. Plain text: there is no browser to open on the box. -->
+        <TextView
+            android:id="@+id/about"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

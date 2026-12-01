@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Focus has to be obvious from three metres away with a remote in hand, so the focused state
+  changes both the fill and the border rather than relying on a subtle tint.
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_focused" />
+            <stroke android:width="3dp" android:color="@color/accent_green" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <!-- a mouse pointer over it (monitor first, 0.35): the fill only, focus keeps the border -->
+    <item android:state_hovered="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_focused" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface_focused" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/surface" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</selector>

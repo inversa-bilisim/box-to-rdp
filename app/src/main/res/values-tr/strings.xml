@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_capture_label">RDP tuş yakalama</string>
+    <string name="key_capture_description">Uzak masaüstü oturumu açıkken Windows tuşu, Alt+Tab ve F tuşları gibi Android\'in kendisi için kullandığı tuşları Windows\'a iletir. Oturum kapalıyken hiçbir tuşa dokunmaz; ekran içeriğini okumaz.</string>
+
+    <string name="no_profiles">Henüz bağlantı yok. Eklemek için üstteki “Yeni bağlantı”ya tıklayın.</string>
+    <string name="edit">Düzenle</string>
+    <string name="duplicate">Çoğalt</string>
+    <string name="duplicate_name">%1$s (kopya)</string>
+    <string name="save">Kaydet</string>
+    <string name="delete">Sil</string>
+    <string name="cancel">Vazgeç</string>
+
+    <string name="name">Ad</string>
+    <string name="host">Sunucu</string>
+    <string name="port">Port</string>
+    <string name="user">Kullanıcı</string>
+    <string name="domain">Etki alanı</string>
+    <string name="password">Parola</string>
+    <string name="keyboard">Klavye düzeni</string>
+    <string name="display">Çözünürlük</string>
+    <string name="graphics">Görüntü</string>
+    <string name="sound">Ses</string>
+    <string name="drives">Kutuya takılan USB bellekleri Windows\'a aç</string>
+    <string name="connect_on_start">Açılışta bağlan</string>
+    <string name="host_required">Sunucu adresi gerekli.</string>
+
+    <string name="display_screen">Ekranla aynı</string>
+    <string name="display_screen_size">Ekranla aynı (%1$dx%2$d)</string>
+    <string name="display_add">Yeni çözünürlük ekle…</string>
+    <string name="display_add_button">Ekle</string>
+    <string name="display_width">Genişlik</string>
+    <string name="display_height">Yükseklik</string>
+    <string name="display_add_message">Genişlik ve yükseklik, piksel olarak. Bu ekran %1$dx%2$d. Ekranla aynı oranda olmayan bir boyut ekranı dolduracak şekilde esnetilir.</string>
+    <string name="display_add_invalid">%1$d ile %2$d arasında, genişlik çift sayı</string>
+
+
+    <!-- oturum çubuğu -->
+    <string name="bar_cad">Ctrl+Alt+Del</string>
+    <string name="bar_disconnect">Bağlantıyı kes</string>
+    <string name="bar_close">Kapat</string>
+    <string name="bar_hint">Bu çubuğu sağ Ctrl + sağ Shift açar</string>
+    <string name="settings">Ayarlar</string>
+
+    <!-- yeniden bağlanma -->
+    <string name="reconnecting">Yeniden bağlanılıyor\u2026</string>
+    <string name="reconnecting_detail">%1$s \u2014 %2$d. deneme</string>
+    <string name="reconnect_failed">Bağlanılamadı</string>
+    <string name="retry">Yeniden dene</string>
+    <string name="back_to_list">Bağlantılara dön</string>
+
+    <!-- sertifika -->
+    <string name="cert_title">Bu sunucu doğru sunucu mu?</string>
+    <string name="cert_changed_title">Bu sunucunun sertifikası değişmiş</string>
+    <string name="cert_body">%1$s, kimsenin kefil olmadığı bir sertifika sunuyor. Kendi ağınızdaki bir uzak masaüstü sunucusu için bu olağandır: parmak izini bir kez doğrulayın, bir daha sorulmaz.</string>
+    <string name="cert_changed_body">%1$s, daha önce güvendiğinizden başka bir sertifikayla yanıt verdi. Sunucu yeniden kurulduysa beklenen bir şeydir. Kurulmadıysa, bu kutuyla sunucu arasına birisi girmiş olabilir.</string>
+    <string name="cert_fingerprint">Parmak izi\n%1$s</string>
+    <string name="cert_old_fingerprint">Önceden güvenilen\n%1$s</string>
+    <string name="cert_issuer">%1$s için, %2$s tarafından verilmiş</string>
+    <string name="cert_trust">Güven</string>
+    <string name="cert_once">Yalnızca bu kez</string>
+    <string name="cert_refuse">Bağlanma</string>
+    <string name="cert_refused">Bağlantı kesildi: sertifika kabul edilmedi.</string>
+
+    <!-- ayarlar ekranı -->
+    <string name="background_minutes">Arka plandaki oturum</string>
+    <string name="background_forever">Açık kalsın</string>
+    <string name="background_minutes_value">%1$s sonra kapansın</string>
+    <string name="background_explain">Uygulamadan çıktığınızda oturum sunucuda açık kalır ve geri döndüğünüzde kaldığınız yerden devam edersiniz. Bu ayar, sunucunun oturumu ne kadar bekleteceğini belirler.</string>
+    <string name="forget_certificates">Güvenilen sunucuları unut</string>
+    <string name="forget_certificates_done">Güvenilen sertifikalar unutuldu. Sonraki bağlantıda yeniden sorulacak.</string>
+    <string name="forget_certificates_none">Unutulacak bir şey yoktu.</string>
+    <string name="minutes_15">15 dakika</string>
+    <string name="minutes_30">30 dakika</string>
+    <string name="hours_1">1 saat</string>
+    <string name="hours_2">2 saat</string>
+    <string name="hours_4">4 saat</string>
+
+    <!-- kutuyla birlikte başlama -->
+    <string name="autostart_heading">Kutuyla birlikte başlama</string>
+    <string name="autostart_started">Kutu en son açıldığında (%1$s) uygulama kendi başladı.</string>
+    <string name="autostart_attempted">Kutu en son açıldığında (%1$s) Android uygulamanın açılmasına izin vermedi. Oturum bir tuş uzakta, ama kutu doğrudan Windows\'a gitmiyor.</string>
+    <string name="autostart_refused">Kutu en son açıldığında (%1$s) Android uygulamayı açmayı reddetti (%2$s).</string>
+    <string name="autostart_no_profile">Kutuyla birlikte başlayacak bir bağlantı seçili değil. Bir bağlantıyı açıp \"Açılışta bağlan\"ı işaretleyin.</string>
+    <string name="autostart_untested">Bu sürüm kurulduğundan beri kutu kapatılıp açılmadı, söylenecek bir şey yok.</string>
+    <string name="autostart_permission_hint">\"Diğer uygulamaların üzerinde göster\" izni kısıtlamayı kaldırıyor. adb ile: appops set %1$s SYSTEM_ALERT_WINDOW allow</string>
+    <string name="open_android_settings">Android ayarlarını aç</string>
+    <string name="settings_not_available">Bu kutu o ayar ekranını sunmuyor. Yukarıdaki adb komutunu kullanın.</string>
+
+    <!-- DPI -->
+    <string name="dpi_scale">Yazı ve simge boyutu</string>
+    <string name="dpi_100">Normal (%100)</string>
+    <string name="dpi_140">Büyük (%140)</string>
+    <string name="dpi_180">Çok büyük (%180)</string>
+
+    <!-- ilk açılış sorusu ve Ayarlar: kutunun kullanımı (UiScale) -->
+    <string name="ui_mode_question">Bu kutuyu nasıl kullanacaksınız?</string>
+    <string name="ui_mode_desk">Masa başında</string>
+    <string name="ui_mode_desk_body">Monitör, klavye ve fare. Menüler normal boyutta.</string>
+    <string name="ui_mode_tv">Televizyonda</string>
+    <string name="ui_mode_tv_body">Kumandayla, uzaktan. Menüler büyük.</string>
+    <string name="ui_mode_later">Sonradan Ayarlar\'dan değiştirebilirsiniz. Windows masaüstü bundan etkilenmez.</string>
+    <string name="ui_mode">Kullanım</string>
+    <string name="ui_size">Menü boyutu</string>
+    <string name="ui_size_value">%%%1$d</string>
+    <string name="ui_size_recommended">%1$s (önerilen)</string>
+    <string name="ui_explain">Yalnızca bu uygulamanın menülerinin boyutunu değiştirir. Windows masaüstünün boyutu her bağlantıda, “Yazı ve simge boyutu” altında ayarlanır.</string>
+
+    <!-- bağlantı ekranı, önce monitör (0.35) -->
+    <string name="menu_new">Yeni bağlantı</string>
+    <string name="menu_templates">Bağlantı şablonları</string>
+    <string name="menu_users">Kullanıcılar</string>
+    <string name="more">Diğer</string>
+    <string name="connect">Bağlan</string>
+    <string name="tile_startup">Açılışta bağlanır</string>
+    <string name="tile_no_user">Kullanıcı yok, Windows soracak</string>
+    <string name="startup_on">Açılışta bağlan</string>
+    <string name="startup_off">Açılışta bağlanmasın</string>
+    <string name="connection_delete_confirm">Bu bağlantı silinsin mi?</string>
+    <string name="edit_connection">Bağlantıyı düzenle</string>
+    <string name="step_of">%1$s · adım %2$d / %3$d</string>
+    <string name="next">İleri</string>
+    <string name="back">Geri</string>
+    <string name="optional">isteğe bağlı</string>
+    <string name="name_required">Bir ad gerekli.</string>
+
+    <!-- sihirbaz -->
+    <string name="wiz_connection">Bağlantı</string>
+    <string name="wiz_options">Bağlantı seçenekleri</string>
+    <string name="wiz_user">Kullanıcı</string>
+    <string name="connection_name">Ad</string>
+    <string name="connection_name_hint">Bağlantı için bir isim, örn. Ofis</string>
+    <string name="address">Adres</string>
+    <string name="address_hint">Sunucu adı ya da IP adresi</string>
+    <string name="template">Şablon</string>
+    <string name="template_pick">Şablondan doldur…</string>
+    <string name="template_filled">Dolduruldu: %1$s</string>
+    <string name="template_none">Sıfırdan (varsayılan değerler)</string>
+    <string name="template_explain">Şablon aşağıdaki seçenekleri doldurur, sonra istediğinizi değiştirebilirsiniz. Şablonu sonradan değiştirmek bu bağlantıyı değiştirmez.</string>
+    <string name="save_as_template">Bu seçenekleri şablon olarak kaydet</string>
+    <string name="template_saved">Şablon kaydedildi: %1$s</string>
+    <string name="user_hint">Kullanıcı adı</string>
+    <string name="user_pick">Seç</string>
+    <string name="user_pick_title">Kayıtlı kullanıcılar</string>
+    <string name="user_none_saved">Henüz kayıtlı kullanıcı yok. Üstteki Kullanıcılar menüsünden ekleyebilirsiniz.</string>
+    <string name="user_linked">Kayıtlı kullanıcı. Parola Kullanıcılar\'dan gelir: orada değiştirince bu kullanıcıyı kullanan bütün bağlantılar yeni parolayı alır.</string>
+    <string name="user_save_to_list">Kullanıcılar\'a da kaydet</string>
+    <string name="user_empty_explain">Parolayı boş bırakırsanız her bağlanışta sorulur.</string>
+
+    <!-- kullanıcılar -->
+    <string name="users_empty">Kayıtlı kullanıcı yok. Kayıtlı bir kullanıcı istediğiniz kadar bağlantıda seçilebilir; Windows parolası değişince yalnızca burada bir kez değiştirilir.</string>
+    <string name="user_new">Yeni kullanıcı</string>
+    <string name="user_edit">Kullanıcıyı düzenle</string>
+    <string name="user_explain">Bağlantılar bu kullanıcıyı 3. adımda, Kullanıcı\'da seçer.</string>
+    <string name="user_used_by">%1$d bağlantıda kullanılıyor</string>
+    <string name="user_unused">Hiçbir bağlantıda kullanılmıyor</string>
+    <string name="user_required">Kullanıcı adı gerekli.</string>
+    <string name="user_delete_confirm">Bu kullanıcı silinsin mi?</string>
+    <string name="user_delete_used">%1$d bağlantı bu kullanıcıyı kullanıyor. Silinirse o bağlantılarda Windows kullanıcı adı ve parola soracak.</string>
+
+    <!-- şablonlar -->
+    <string name="templates_empty">Henüz şablon yok. Şablon, bağlantı seçeneklerini bir ad altında saklar; yeni bağlantılar ondan doldurulabilir.</string>
+    <string name="template_new">Yeni şablon</string>
+    <string name="template_edit">Şablonu düzenle</string>
+    <string name="template_name">Şablon adı</string>
+    <string name="template_delete_confirm">Bu şablon silinsin mi? Ondan doldurulmuş bağlantılar seçeneklerini korur.</string>
+
+    <!-- uygulamanın kendi yazı alanları için klavye düzeni (0.38) -->
+    <string name="local_keyboard">Bu uygulamada klavye düzeni</string>
+    <string name="local_keyboard_explain">Buradaki ad, adres ve parolaları yazmak için. Windows içindeki düzen her bağlantıda ayrı seçilir.</string>
+    <string name="mode_to_tv">Televizyon kullanımına geç</string>
+    <string name="mode_to_desk">Masa başı kullanımına geç</string>
+    <string name="mode_now_tv">Televizyonda kullanım</string>
+    <string name="mode_now_desk">Masa başında kullanım</string>
+    <string name="keyboard_on">Ekran klavyesi açık</string>
+    <string name="keyboard_off">Ekran klavyesi kapalı</string>
+    <string name="keyboard_show">Ekran klavyesini göster</string>
+    <string name="keyboard_hide">Ekran klavyesini gizle</string>
+    <string name="soft_keyboard">Ekran klavyesi</string>
+    <string name="soft_keyboard_auto">Kullanıma göre (şu an: %1$s)</string>
+    <string name="soft_keyboard_on">görünür</string>
+    <string name="soft_keyboard_off">gizli</string>
+    <string name="soft_keyboard_show">Her zaman göster</string>
+    <string name="soft_keyboard_hide">Hiç gösterme</string>
+    <string name="soft_keyboard_explain">Yalnızca bu ekranlarda yazmak için; Windows\'a klavyenizle yazılır. Menü çubuğundaki klavye düğmesi de bunu değiştirir.</string>
+    <string name="kbd_auto">Otomatik: %1$s</string>
+    <string name="kbd_trq">Türkçe Q</string>
+    <string name="kbd_us">İngilizce (ABD)</string>
+    <string name="kbd_system">Android\'in ayarı</string>
+
+    <!-- kayıtlı parola yokken bağlanmadan önce sorulur (CredentialPrompt) -->
+    <string name="cred_missing">Bu bağlantı için kayıtlı parola yok. Windows bir şey göstermeden önce parolayı istiyor.</string>
+    <string name="cred_rejected">Windows kullanıcı adını ya da parolayı kabul etmedi. Yeniden girin.</string>
+    <string name="cred_save">Parolayı kaydet</string>
+    <string name="cred_save_linked">Parolayı %1$s için kaydet (bu kullanıcıyı kullanan bütün bağlantılar)</string>
+
+    <!-- görüntü kipleri ve açıklamaları (açıklamalı ChoiceRow) -->
+    <string name="apply">Uygula</string>
+    <string name="gfx_progressive">GFX (progressive)</string>
+    <string name="gfx_avc420">GFX + H.264 (AVC420)</string>
+    <string name="gfx_plain">GFX (sunucu seçsin)</string>
+    <string name="gfx_rfx">GFX + RemoteFX</string>
+    <string name="gfx_off">Klasik bitmap</string>
+    <string name="gfx_progressive_desc">Önerilen, varsayılan. Sunucuda hiçbir ayar gerektirmez.\n\nGörüntü bu cihazda çözülür, H.264 kullanılmaz. Ofis işi ve tarayıcı için en iyisi: yazılar keskin kalır, ekran hızlı tepki verir.\n\nVideo ya da pencere sürükleme gibi hareketli içerikte H.264 kadar akıcı değildir.</string>
+    <string name="gfx_avc420_desc">Video için düşünülmüş H.264 kipi. Sunucuda grup ilkesi gerekir:\nBilgisayar Yapılandırması → Yönetim Şablonları → Windows Bileşenleri → Uzak Masaüstü Hizmetleri → Uzak Masaüstü Oturumu Ana Bilgisayarı → Uzak Oturum Ortamı\n• Prioritize H.264/AVC 444 graphics mode for Remote Desktop connections (H.264/AVC 444 grafik modunu önceliklendir)\n• Configure H.264/AVC hardware encoding for Remote Desktop connections (H.264/AVC donanım kodlamasını yapılandır)\n\nNot: Windows 11 dahil bazı Windows sürümleri, yalnızca bu kipi destekleyen istemciye H.264 göndermez. Bu durumda görüntü progressive ile aynı olur.</string>
+    <string name="gfx_plain_desc">GFX açık, sıkıştırma yöntemini sunucu seçer; H.264 kapalı. Sunucuda ayar gerektirmez.\n\nProgressive ile görüntüde bozulma görürseniz deneyin.</string>
+    <string name="gfx_rfx_desc">GFX, eski RemoteFX sıkıştırmasıyla (Windows 7 / Server 2008 R2 dönemi). Sunucuda ayar gerektirmez.\n\nDaha çok eski sunucularda işe yarar. Güncel Windows\'ta progressive genellikle daha iyi sonuç verir.</string>
+    <string name="gfx_off_desc">GFX kapalı: ekranı göndermenin en eski yolu, eski Windows sürümleri dahil her RDP sunucusu anlar.\n\nGenellikle ağı en çok yoran seçenektir. Yalnızca diğer kipler bağlanmazsa ya da görüntü gelmezse kullanın.</string>
+
+    <string name="recent_hosts">Önceki adresler</string>
+    <string name="forget">Unut</string>
+
+    <string name="quick_title">Hızlı bağlantı</string>
+    <string name="cred_quick">Hızlı bağlantı varsayılan ayarları kullanır ve kaydedilmez. Parola yalnızca bu bağlantı için kullanılır.</string>
+
+    <string name="show_password">Parolayı göster</string>
+    <string name="hide_password">Parolayı gizle</string>
+    <string name="move_left">Sola taşı</string>
+    <string name="move_right">Sağa taşı</string>
+    <string name="about">Box to RDP %1$s · GNU GPL sürüm 3 ya da sonrası altında özgür yazılımdır, hiçbir garantisi yoktur.\nKaynak kodu: github.com/inversa-bilisim/box-to-rdp</string>
+</resources>

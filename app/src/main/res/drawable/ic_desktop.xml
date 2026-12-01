@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A monitor on a stand: what every saved connection is. Drawn here, not taken from anywhere. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M6,8h36a2,2 0,0 1,2 2v22a2,2 0,0 1,-2 2H6a2,2 0,0 1,-2 -2V10a2,2 0,0 1,2 -2z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M24,34v6M15,41h18" />
+    <path
+        android:fillColor="#22D39A"
+        android:pathData="M10,13h12v8H10z" />
+</vector>

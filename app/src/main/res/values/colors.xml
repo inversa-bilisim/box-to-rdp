@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette, taken from the logo artwork in brand/ -->
+    <color name="ic_launcher_background">#0B1E2D</color>
+
+    <color name="bg">#0B1E2D</color>
+    <!-- rows and fields sit slightly above the background so focus is readable on a TV -->
+    <color name="surface">#14293B</color>
+    <color name="surface_focused">#1E3D57</color>
+    <color name="accent_green">#22D39A</color>
+    <color name="accent_blue">#2E9BF0</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9FB3C8</color>
+    <color name="danger">#E5484D</color>
+
+    <!-- connection tiles and the side panel (0.35) -->
+    <color name="tile_top">#17405F</color>
+    <color name="tile_top_hover">#1F5379</color>
+    <color name="panel">#102536</color>
+    <color name="panel_scrim">#99050E16</color>
+    <color name="divider">#22FFFFFF</color>
+
+    <!-- over a live session: dark enough to read against a bright desktop, not fully opaque so it
+         stays obvious that the session is still there underneath -->
+    <color name="scrim">#E60B1E2D</color>
+    <color name="bar">#F014293B</color>
+</resources>

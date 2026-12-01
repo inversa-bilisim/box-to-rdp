@@ -1,0 +1,21 @@
+/toolchain/
+/third_party/
+/native/build/
+/native/prefix/
+/app/src/main/jniLibs/
+/app/build/
+/build/
+/.gradle/
+/.kotlin/
+/local.properties
+/dist/
+/arsiv/
+
+# cihazdan alınan loglar: sunucu adresi ve kimlik bilgisi içerebilir
+/rdpperf*.txt
+/rdppref*.txt
+
+# release signing key: never in the repository (it lives in ~/.config/boxtordp-release)
+*.jks
+*.keystore
+keystore.properties
